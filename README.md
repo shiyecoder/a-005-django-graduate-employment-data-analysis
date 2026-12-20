@@ -3,7 +3,7 @@
 **项目编号** `A-005`  
 **技术栈** Django / Vue
 
-需要源码、SQL 或配套资料，请通过[领取说明](https://github.com/shiyecoder/project-showcase/blob/main/GET-PROJECT.md)里的微信或抖音联系，发送「领取项目 A-005，基于Django+Vue的毕业生就业数据分析管理可视化系统的设计与实现」。具体材料以回复为准。
+**项目源码收费出售。** 需要源码、SQL 或配套资料，请通过[购买说明](https://github.com/shiyecoder/project-showcase/blob/main/GET-PROJECT.md)里的微信或抖音联系，发送「购买项目 A-005，基于Django+Vue的毕业生就业数据分析管理可视化系统的设计与实现」。具体价格、材料清单与交付方式以双方确认为准。
 
 ## 项目简介
 
@@ -83,6 +83,6 @@
 
 ### 演示视频
 
-原项目包含演示视频。联系时发送「领取项目 A-005」，可一并询问对应视频。
+原项目包含演示视频。联系时发送「购买项目 A-005」，可一并询问对应视频。
 
 [返回项目总目录](https://github.com/shiyecoder/project-showcase)
